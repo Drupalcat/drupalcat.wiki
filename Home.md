@@ -1,3 +1,12 @@
+## Eines necessàries
+
+Redactar els requisits que caldrà tenir
+
+* Git
+* Compte de github
+* Entorn local configurat
+* ...
+
 ## Com funcionarem?
 
 ### Issue queue
