@@ -36,3 +36,7 @@ L'històric es mantindrà amb una versió estàtica de Drupal.cat en HTML.
 ### Groups.drupal.org
 * Esdeveniments/Sessions
 * Notícies
+
+# Material necessari per a la propera quedada
+* Còpia del Drupal 6 + base de dades
+* Confirmació de la infraestructura final del web (AED)
