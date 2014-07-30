@@ -31,4 +31,8 @@ L'històric es mantindrà amb una versió estàtica de Drupal.cat en HTML.
 * Contingut destacat de portada
 * Llistat de membres
 * Pàgines estàtiques
-* Blocs amb contingut de Drupal.org
+* Blocs amb contingut de groups.drupal.org/catalan
+
+### Groups.drupal.org
+* Esdeveniments/Sessions
+* Notícies
