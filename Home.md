@@ -22,7 +22,9 @@ Versió llarga:
 1. Fer una branca nova per a cada canvi (idealment hauria de correspondre a una issue del [llistat d'issues](https://github.com/Drupalcat/drupalcat/issues) -en cas de no haver-ne cap, seria convenient crear una issue corresponent)
 1. Fer un push de la branca al nostre fork
 1. Fer un pull request des de la branca anterior del nostre fork al repositori original de drupalcat (aquest mateix repositori)
-1. Després de que una altra persona hagi aprovat el pull request, els canvis s'integraran al repositori de drupalcat, i per tant caldrà actualitzar el nostre fork per a que estigui sempre sincronitzat. Les instruccions sobre com fer-ho estàn a [aquest enllaç a la documentació de github](https://help.github.com/articles/syncing-a-fork/) 
+1. Després de que una altra persona hagi aprovat el pull request, els canvis s'integraran al repositori de drupalcat, i per tant caldrà actualitzar el nostre fork per a que estigui sempre sincronitzat. Això consta de dues passes:
+ 1. Configurar un remot per al fork (només caldrà fer-ho la primera vegada) ([veure aquest enllaç a la documentació de github](https://help.github.com/articles/configuring-a-remote-for-a-fork/) )
+ 1. Sincronitzar el fork amb el repositori remot [veure aquest enllaç a la documentació de github](https://help.github.com/articles/syncing-a-fork/) 
 
 ### Issue queue
 
