@@ -11,9 +11,9 @@ Redactar els requisits que caldrà tenir
 
 * Totes les tasques es centralitzaran a la issue queue d'aquest repositori.
 * Treballarem amb pull-requests:
-** Cada persona haurà de fer un fork d'aquest repositori per a fer les modificacions al seu repo
-** Es farà un pull request amb els canvis
-** Una vegada fet el merge del pull request per una persona que no sigui l'autor del pull request caldrà sincronitzar el repositori local (veure https://help.github.com/articles/syncing-a-fork/) 
+ * Cada persona haurà de fer un fork d'aquest repositori per a fer les modificacions al seu repo
+ * Es farà un pull request amb els canvis
+ * Una vegada fet el merge del pull request per una persona que no sigui l'autor del pull request caldrà sincronitzar el repositori local (veure https://help.github.com/articles/syncing-a-fork/) 
 
 ### Issue queue
 
